@@ -1,0 +1,28 @@
+{
+  "name": "neighbourly",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Neighbourly - community problem-reporting and neighbour-help app (real shared server)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "seed": "node server/seed-demo.js",
+    "make-admin": "node server/make-admin.js",
+    "test": "node tests/e2e.js && node tests/ui-smoke.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3",
+    "socket.io-client": "^4.8.4"
+  }
+}
