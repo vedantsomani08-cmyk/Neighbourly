@@ -1,0 +1,309 @@
+2026-12-07T06:22:12Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-12-07T06:22:12Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-12-07T06:22:16Z INF +--------------------------------------------------------------------------------------------+
+2026-12-07T06:22:16Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-12-07T06:22:16Z INF |  https://por-advertisement-infants-date.trycloudflare.com                                  |
+2026-12-07T06:22:16Z INF +--------------------------------------------------------------------------------------------+
+2026-12-07T06:22:16Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-12-07T06:22:16Z INF Version 2026.11.1 (Checksum 341deda3db5ec498a0482254d6c38c0b7cf01a30c37bb5dd95d2216d08955e35)
+2026-12-07T06:22:16Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-12-07T06:22:16Z INF Settings: map[edge-ip-version:4 ha-connections:1 p:http2 protocol:http2 url:http://127.0.0.1:3000]
+2026-12-07T06:22:16Z INF cloudflared will not automatically update on Windows systems.
+2026-12-07T06:22:16Z INF Generated Connector ID: 2ee58b7b-e4ad-4edb-a8b7-94184e6df41f
+2026-12-07T06:22:16Z INF Initial protocol http2
+2026-12-07T06:22:16Z INF ICMP proxy will use 192.168.0.102 as source for IPv4
+2026-12-07T06:22:16Z INF ICMP proxy will use fe80::bbb4:88e8:273f:a371 in zone WiFi as source for IPv6
+2026-12-07T06:22:16Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-12-07T06:22:16Z INF ICMP proxy will use 192.168.0.102 as source for IPv4
+2026-12-07T06:22:16Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T06:22:16Z INF ICMP proxy will use fe80::bbb4:88e8:273f:a371 in zone WiFi as source for IPv6
+2026-12-07T06:22:16Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-12-07T06:22:16Z INF +--------------------------------------------------------------------------------------+
+2026-12-07T06:22:16Z INF |                               CONNECTIVITY PRE-CHECKS                                |
+2026-12-07T06:22:16Z INF +--------------------------------------------------------------------------------------+
+2026-12-07T06:22:16Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                        |
+2026-12-07T06:22:16Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully      |
+2026-12-07T06:22:16Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully      |
+2026-12-07T06:22:16Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful     |
+2026-12-07T06:22:16Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful     |
+2026-12-07T06:22:16Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful   |
+2026-12-07T06:22:16Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful   |
+2026-12-07T06:22:16Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable               |
+2026-12-07T06:22:16Z INF |                                                                                      |
+2026-12-07T06:22:16Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'http2' as primary protocol.  |
+2026-12-07T06:22:16Z INF +--------------------------------------------------------------------------------------+
+2026-12-07T06:22:16Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=ba395585-ae19-4ba6-b3a2-33c38288ba33 status=pass target=region1.v2.argotunnel.com
+2026-12-07T06:22:16Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=ba395585-ae19-4ba6-b3a2-33c38288ba33 status=pass target=region2.v2.argotunnel.com
+2026-12-07T06:22:16Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=ba395585-ae19-4ba6-b3a2-33c38288ba33 status=pass target=region1.v2.argotunnel.com
+2026-12-07T06:22:16Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=ba395585-ae19-4ba6-b3a2-33c38288ba33 status=pass target=region2.v2.argotunnel.com
+2026-12-07T06:22:16Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=ba395585-ae19-4ba6-b3a2-33c38288ba33 status=pass target=region1.v2.argotunnel.com
+2026-12-07T06:22:16Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=ba395585-ae19-4ba6-b3a2-33c38288ba33 status=pass target=region2.v2.argotunnel.com
+2026-12-07T06:22:16Z INF precheck component="Cloudflare API" details="API is reachable" run_id=ba395585-ae19-4ba6-b3a2-33c38288ba33 status=pass target=api.cloudflare.com:443
+2026-12-07T06:22:16Z INF precheck complete hard_fail=false run_id=ba395585-ae19-4ba6-b3a2-33c38288ba33 suggested_protocol=http2
+2026-12-07T06:22:17Z INF Registered tunnel connection connIndex=0 connection=80ee713d-f986-44bb-892a-ea32742ec36e event=0 ip=198.41.200.63 location=bom10 protocol=http2
+2026-12-07T06:37:47Z INF Lost connection with the edge connIndex=0
+2026-12-07T06:37:47Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-12-07T06:37:47Z ERR Serve tunnel error error="connection with edge closed" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T06:37:47Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T06:37:47Z ERR failed to serve incoming request error="Error shutting down control stream: client disconnected"
+2026-12-07T06:37:48Z ERR Connection terminated error="connection with edge closed" connIndex=0
+2026-12-07T06:37:56Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T06:37:57Z INF Registered tunnel connection connIndex=0 connection=1e8f80d6-84e2-46e9-8c52-b2f3d003f8a4 event=0 ip=198.41.200.63 location=bom12 protocol=http2
+2026-12-07T07:15:30Z INF Lost connection with the edge connIndex=0
+2026-12-07T07:15:30Z ERR Serve tunnel error error="connection with edge closed" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T07:15:30Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T07:15:30Z ERR failed to serve incoming request error="Error shutting down control stream: client disconnected"
+2026-12-07T07:15:31Z ERR Connection terminated error="connection with edge closed" connIndex=0
+2026-12-07T07:15:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T07:15:36Z ERR Unable to establish connection with Cloudflare edge error="DialContext error: dial tcp 198.41.200.63:7844: connectex: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T07:15:36Z ERR Serve tunnel error error="DialContext error: dial tcp 198.41.200.63:7844: connectex: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T07:15:36Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T07:15:37Z ERR Connection terminated error="DialContext error: dial tcp 198.41.200.63:7844: connectex: A socket operation was attempted to an unreachable network." connIndex=0
+2026-12-07T07:16:03Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T07:16:14Z INF Registered tunnel connection connIndex=0 connection=08a3ee90-5053-433a-8399-eccb9d6d4a79 event=0 ip=198.41.200.23 location=bom11 protocol=http2
+2026-12-07T07:17:39Z INF Lost connection with the edge connIndex=0
+2026-12-07T07:17:39Z ERR Serve tunnel error error="connection with edge closed" connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T07:17:39Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T07:17:39Z ERR failed to serve incoming request error="Error shutting down control stream: context canceled"
+2026-12-07T07:17:40Z ERR Connection terminated error="connection with edge closed" connIndex=0
+2026-12-07T07:17:53Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-12-07T07:17:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T07:17:58Z ERR Unable to establish connection with Cloudflare edge error="DialContext error: dial tcp 198.41.200.23:7844: connectex: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T07:17:58Z ERR Serve tunnel error error="DialContext error: dial tcp 198.41.200.23:7844: connectex: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T07:17:58Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T07:17:58Z ERR Connection terminated error="DialContext error: dial tcp 198.41.200.23:7844: connectex: A socket operation was attempted to an unreachable network." connIndex=0
+2026-12-07T07:18:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.107
+2026-12-07T07:18:53Z ERR Unable to establish connection with Cloudflare edge error="DialContext error: dial tcp 198.41.192.107:7844: i/o timeout" connIndex=0 event=0 ip=198.41.192.107
+2026-12-07T07:18:53Z ERR Serve tunnel error error="DialContext error: dial tcp 198.41.192.107:7844: i/o timeout" connIndex=0 event=0 ip=198.41.192.107
+2026-12-07T07:18:53Z INF Retrying connection in up to 8s connIndex=0 event=0 ip=198.41.192.107
+2026-12-07T07:19:00Z ERR Connection terminated error="DialContext error: dial tcp 198.41.192.107:7844: i/o timeout" connIndex=0
+2026-12-07T07:20:20Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T07:20:20Z INF Registered tunnel connection connIndex=0 connection=6a8c2c61-a060-48c0-91bb-16e4815ad138 event=0 ip=198.41.200.63 location=bom08 protocol=http2
+2026-12-07T08:43:03Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-12-07T08:43:09Z ERR Failed to refresh feature selector error="lookup cfd-features.argotunnel.com: dnsquery: This operation returned because the timeout period expired."
+2026-12-07T08:44:00Z INF Lost connection with the edge connIndex=0
+2026-12-07T08:44:00Z ERR Serve tunnel error error="connection with edge closed" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T08:44:00Z ERR failed to serve incoming request error="Error shutting down control stream: context canceled"
+2026-12-07T08:44:00Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T08:44:01Z ERR Connection terminated error="connection with edge closed" connIndex=0
+2026-12-07T08:44:20Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T08:44:20Z ERR Unable to establish connection with Cloudflare edge error="DialContext error: dial tcp 198.41.200.63:7844: connectex: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T08:44:20Z ERR Serve tunnel error error="DialContext error: dial tcp 198.41.200.63:7844: connectex: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T08:44:20Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T08:44:21Z ERR Connection terminated error="DialContext error: dial tcp 198.41.200.63:7844: connectex: A socket operation was attempted to an unreachable network." connIndex=0
+2026-12-07T08:44:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.43
+2026-12-07T08:44:53Z ERR Unable to establish connection with Cloudflare edge error="DialContext error: dial tcp 198.41.200.43:7844: i/o timeout" connIndex=0 event=0 ip=198.41.200.43
+2026-12-07T08:44:53Z ERR Serve tunnel error error="DialContext error: dial tcp 198.41.200.43:7844: i/o timeout" connIndex=0 event=0 ip=198.41.200.43
+2026-12-07T08:44:53Z INF Retrying connection in up to 8s connIndex=0 event=0 ip=198.41.200.43
+2026-12-07T08:44:54Z ERR Connection terminated error="DialContext error: dial tcp 198.41.200.43:7844: i/o timeout" connIndex=0
+2026-12-07T08:45:53Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T08:46:02Z ERR Unable to establish connection with Cloudflare edge error="DialContext error: dial tcp 198.41.200.23:7844: connectex: An established connection was aborted by the software in your host machine." connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T08:46:02Z ERR Serve tunnel error error="DialContext error: dial tcp 198.41.200.23:7844: connectex: An established connection was aborted by the software in your host machine." connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T08:46:02Z INF Retrying connection in up to 16s connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T08:46:08Z ERR Connection terminated error="DialContext error: dial tcp 198.41.200.23:7844: connectex: An established connection was aborted by the software in your host machine." connIndex=0
+2026-12-07T08:46:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:46:58Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T08:46:58Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:46:58Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:47:17Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T08:50:24Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:50:24Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T08:50:24Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:50:24Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:50:24Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T08:53:03Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:53:03Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T08:53:03Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:53:03Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:53:15Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T08:56:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:56:10Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T08:56:10Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:56:10Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:56:19Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T08:59:34Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:59:34Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T08:59:34Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:59:34Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T08:59:39Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:00:16Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:00:16Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:00:16Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:00:16Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:00:24Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:05:34Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:05:34Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:05:34Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:05:34Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:05:45Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:09:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:09:28Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:09:28Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:09:28Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:09:37Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:11:49Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:11:49Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:11:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:11:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:12:13Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:16:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:16:40Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:16:40Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:16:40Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:16:42Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:17:39Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:17:39Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:17:39Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:17:39Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:18:01Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:21:08Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:21:08Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:21:08Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:21:08Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:21:26Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:25:16Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:25:16Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:25:16Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:25:16Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:25:33Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:25:45Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:25:45Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:25:45Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:25:45Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:26:03Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:27:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:27:58Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:27:58Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:27:58Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:28:23Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:29:32Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:29:32Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T09:29:32Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:29:32Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T09:29:32Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T09:33:08Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-12-07T11:06:59Z ERR Failed to refresh feature selector error="lookup cfd-features.argotunnel.com: dnsquery: No DNS servers configured for local system."
+2026-12-07T11:06:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T11:06:59Z ERR Unable to establish connection with Cloudflare edge error="DialContext error: dial tcp 198.41.192.67:7844: connectex: A socket operation was attempted to an unreachable host." connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T11:06:59Z ERR Serve tunnel error error="DialContext error: dial tcp 198.41.192.67:7844: connectex: A socket operation was attempted to an unreachable host." connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T11:07:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.67
+2026-12-07T11:07:04Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-12-07T11:07:26Z ERR Connection terminated error="DialContext error: dial tcp 198.41.192.67:7844: connectex: A socket operation was attempted to an unreachable host." connIndex=0
+2026-12-07T11:11:08Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:11:08Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:11:08Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:11:08Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:11:20Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:15:52Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:15:52Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:15:53Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:15:53Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:16:14Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:17:25Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:17:27Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:17:27Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:17:27Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:17:54Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:17:59Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:18:01Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:18:01Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:18:01Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:18:07Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:19:24Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:19:24Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:19:24Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:19:24Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:19:30Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:22:19Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:22:20Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:22:20Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:22:20Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:22:41Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:24:17Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:24:28Z ERR Unable to establish connection with Cloudflare edge error="TLS handshake with edge error: read tcp 192.168.0.104:49690->198.41.200.23:7844: wsarecv: An existing connection was forcibly closed by the remote host." connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:24:28Z ERR Serve tunnel error error="TLS handshake with edge error: read tcp 192.168.0.104:49690->198.41.200.23:7844: wsarecv: An existing connection was forcibly closed by the remote host." connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:24:28Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.23
+2026-12-07T11:24:46Z ERR Connection terminated error="TLS handshake with edge error: read tcp 192.168.0.104:49690->198.41.200.23:7844: wsarecv: An existing connection was forcibly closed by the remote host." connIndex=0
+2026-12-07T11:25:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:25:29Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:25:29Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:25:29Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:25:59Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:30:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:30:54Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:30:55Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:30:55Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:31:00Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:33:45Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:33:45Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:33:45Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:33:45Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:33:50Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:36:04Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:36:04Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:36:04Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:36:04Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:36:05Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:37:09Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-12-07T11:37:12Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:37:16Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:37:16Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:37:16Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:37:32Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:38:39Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:38:40Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:38:40Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:38:40Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:38:40Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:43:48Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:43:49Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:43:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:43:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:44:16Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:46:49Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:46:49Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:46:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:46:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:47:00Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:47:14Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-12-07T11:48:57Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:48:57Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:48:57Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:48:57Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:49:15Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:53:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:53:00Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:53:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:53:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:53:01Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:55:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:55:29Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:55:29Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:55:29Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:55:43Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:56:12Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:56:12Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:56:12Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:56:12Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:56:39Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T11:58:25Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:58:25Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T11:58:25Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:58:25Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T11:58:33Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T12:01:48Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T12:01:48Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T12:01:48Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T12:01:48Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T12:02:03Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T12:02:04Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T12:02:04Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T12:02:04Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T12:02:04Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T12:02:22Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T12:04:25Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T12:04:25Z ERR failed to serve incoming request error="Unauthorized: Tunnel not found"
+2026-12-07T12:04:25Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T12:04:25Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.200.63
+2026-12-07T12:04:31Z ERR Connection terminated error="Unauthorized: Tunnel not found" connIndex=0
+2026-12-07T12:04:58Z INF Initiating graceful shutdown due to signal terminated ...

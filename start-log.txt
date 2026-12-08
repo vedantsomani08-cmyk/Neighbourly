@@ -1,0 +1,6 @@
+
+  Neighbourly is running:  http://127.0.0.1:3000
+  Keep this window open. Closing it stops the app.
+  Data folder: C:\Users\vedan\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\local-agent-mode-sessions\f884282e-0c97-44fb-a2c0-601a42218184\37c67a64-5378-4c1b-bdcd-ceb8a9d48e5b\0f9a19a7\outputs\neighbourly-server\neighbourly\data
+  Share it with friends using a tunnel — see README.md
+
