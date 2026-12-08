@@ -22,6 +22,25 @@ const DATA_DIR = (process.env.DATA_DIR = process.env.DATA_DIR || path.join(ROOT,
 process.env.UPLOAD_DIR = process.env.UPLOAD_DIR || path.join(ROOT, "uploads");
 fs.mkdirSync(DATA_DIR, { recursive: true });
 
+const persist = require("./persist");
+
+async function main() {
+  // Bring back the saved database/photos (only when MONGODB_URI is set) BEFORE the DB is opened.
+  try {
+    if (await persist.init({ dataDir: DATA_DIR, uploadDir: process.env.UPLOAD_DIR })) console.log("  Backups: ON →", persist.storeName());
+    else if (process.env.RENDER) {
+      console.warn("\n  ************************************************************************");
+      console.warn("  WARNING: Backups are OFF. Render's free plan wipes the disk on every restart,");
+      console.warn("  so ALL accounts and posts will disappear and nobody will be able to sign in.");
+      console.warn("  Fix: Render -> your service -> Environment -> add MONGODB_URI (your Atlas link).");
+      console.warn("  ************************************************************************\n");
+    }
+  } catch (e) {
+    console.error("\n  Could not restore your saved data:", e.message);
+    console.error("  Check GITHUB_BACKUP_REPO and GITHUB_TOKEN (or MONGODB_URI). Not starting, to avoid losing data.\n");
+    process.exit(1);
+  }
+
 // Persistent signing secret (generated once, stored next to the database).
 if (!process.env.JWT_SECRET) {
   const f = path.join(DATA_DIR, ".jwt-secret");
@@ -37,11 +56,20 @@ const h = core.helpers();
 const { db, auth, visibleSql, str, verifyToken, setIo, online, UPLOAD_DIR } = h;
 const { migrate } = require("./migrate");
 migrate(db);
+persist.attach(db);
+
+// Save a backup shortly after anything changes (POST/PUT/DELETE that succeeded).
+const afterChange = (req, res, next) => {
+  if (req.method !== "GET" && req.method !== "HEAD" && req.method !== "OPTIONS")
+    res.on("finish", () => { if (res.statusCode < 400) persist.backupSoon(); });
+  next();
+};
 
 const app = express();
 app.set("trust proxy", 1); // works behind a tunnel / reverse proxy
 app.disable("x-powered-by");
 app.use(cors());
+app.use(afterChange);
 app.use(express.json({ limit: "1mb" }));
 app.use((req, res, next) => {
   res.setHeader("X-Content-Type-Options", "nosniff");
@@ -71,7 +99,9 @@ app.use("/uploads", express.static(UPLOAD_DIR, { maxAge: "7d", index: false, dot
 app.use(express.static(path.join(ROOT, "public"), { index: "index.html", maxAge: 0 }));
 
 // --- API ---
-app.get("/api/health", (req, res) => res.json({ ok: true }));
+app.get("/api/health", (req, res) =>
+  res.json({ ok: true, version: "2026-12-08", backups: persist.enabled() ? String(persist.storeName()).split(" ")[0] : "OFF" })
+);
 app.get("/api/search", auth, (req, res) => {
   const q = `%${str(req.query.q, 80)}%`;
   const v = visibleSql(req.user);
@@ -85,7 +115,8 @@ app.get("/api/search", auth, (req, res) => {
 });
 
 const R = core.routers;
-app.use("/api/communities", require("./invites")(h)); // invite links (must come before the generic community routes)
+app.use("/api/communities", require("./invites")(h));
+app.use("/api/admin", require("./account")(h)); // admin password reset // invite links (must come before the generic community routes)
 app.use("/api", R.auth());
 app.use("/api/communities", R.communities());
 app.use("/api/posts", R.posts());
@@ -147,6 +178,19 @@ io.on("connection", (socket) => {
 });
 
 if (!db.prepare("SELECT COUNT(*) n FROM users").get().n && process.env.SEED_DEMO === "1") core.seed().seed();
+if (persist.enabled()) persist.backupSoon();
+
+// Hosts send SIGTERM before restarting/redeploying: save one last time.
+let stopping = false;
+for (const sig of ["SIGTERM", "SIGINT"]) {
+  process.on(sig, async () => {
+    if (stopping) return;
+    stopping = true;
+    console.log("  Shutting down" + (persist.enabled() ? ", saving backup..." : "..."));
+    try { await persist.close(); } catch (e) { console.error(e.message); }
+    process.exit(0);
+  });
+}
 
 const PORT = Number(process.env.PORT) || 3000;
 server.on("error", (e) => {
@@ -160,3 +204,6 @@ server.listen(PORT, () => { // no host = reachable on both IPv4 and IPv6
   console.log("  Data folder:", DATA_DIR);
   console.log("  Share it with friends using a tunnel — see README.md\n");
 });
+}
+
+main();
